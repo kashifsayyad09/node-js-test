@@ -1,0 +1,13 @@
+{
+  "name": "space-signal-frontend",
+  "version": "1.0.0",
+  "description": "Node.js frontend server inspired by Space Signal 3D",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": ["nodejs", "frontend", "space", "signal", "3d"],
+  "author": "",
+  "license": "ISC"
+}
